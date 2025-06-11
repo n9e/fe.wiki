@@ -1,14 +1,14 @@
 # 1.前端构建结果配置统一url前置项
 
 
-在package.json里面的scripts里面有build：prefix的脚本，里面有设置VITE-PREFIX设置项，就是前端资源打包完成后的统一url前置项，这里假设说修改成`VITE_PREFIX=/nightingale`,即：
+在package.json里面的scripts里面有build：prefix的脚本，里面有设置VITE-PREFIX设置项，就是前端资源打包完成后的统一url前置项，这里假设说修改成VITE_PREFIX=/nightingale,即：
 
 
 ```"build:prefix": "node comb_feats ${npm_config_custom_options} && tsc && cross-env NODE_OPTIONS=--max-old-space-size=6096 VITE_PREFIX=/nightingale vite build --mode advanced"```
 
 
 然后执行`npm run build:prefix`,就会生成打包结果在pub目录下，在index.html中检查到前端资源已经加上了前缀，这里是一个例子
-`<link rel="stylesheet" href="**/nightingale**/assets/index-4f0b5f85.css">`
+<link rel="stylesheet" href="**/nightingale**/assets/index-4f0b5f85.css">
 
 
 # 2.nginx配置
