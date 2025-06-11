@@ -82,7 +82,9 @@ Vite 构建产物的资源
 比如：import img from './assets/logo.png'，最终访问路径会是 /nightingale/assets/logo.png。
 
 但是本项目中资源引用方式均为绝对引用，开发过程中使用 /image/xxx.png、/font/xxx.ttf 这种绝对路径，Vite 不会自动帮加前缀。
-从而导致资源请求走根路径，只有 nginx 配置了 /image/、/font/ 才能访问到。
+
+
+所以只有 nginx 配置了 /image/、/font/ 才能访问到静态资源。
 
 
 
