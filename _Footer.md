@@ -38,7 +38,7 @@ server {
         try_files $uri $uri/ /index.html;
     }
 
-    # 其他静态资源（如有需要）
+    # 静态资源
     location /image/ {
         alias [前端构建输出目录]/image/; 
     }
