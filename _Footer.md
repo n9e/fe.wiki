@@ -8,9 +8,9 @@
 
 
 然后执行`npm run build:prefix`,就会生成打包结果在pub目录下，在index.html中检查到前端资源已经加上了前缀，这里是一个例子
+
+
   <script src="/nightingale/js/placement.min.js"></script>
-
-
 # 2.nginx配置
 
 ```
